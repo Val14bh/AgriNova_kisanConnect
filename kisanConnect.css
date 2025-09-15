@@ -1,0 +1,141 @@
+/* Small custom tweaks on top of Tailwind */
+
+/* Card avatar style for circular illustrated avatar */
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #4f46e5 0%, #7c3aed 100%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+}
+
+/* Subtle divider similar to screenshot */
+.farmer-divider {
+  height: 1px;
+  background: #E6E6E6;
+  margin: 18px 0;
+}
+
+/* Ensure long storyline wraps nicely */
+.storyline {
+  white-space: pre-wrap;
+}
+
+/* Small responsive container width adjustment for large hero text spacing */
+@media (min-width: 1024px) {
+  header .max-w-6xl { max-width: 900px; }
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f9f9f9;
+}
+
+/* Header */
+.header {
+  background: #2e5f31;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header .logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.search-bar input {
+  padding: 6px;
+  border-radius: 4px;
+  border: none;
+  width: 250px;
+}
+
+.header-right a, .header-right span {
+  margin-left: 15px;
+  color: white;
+  text-decoration: none;
+}
+
+/* Donation container */
+.donation-container {
+  max-width: 800px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+
+.donation-options {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.donation-btn {
+  padding: 10px 20px;
+  background: #f3f3f3;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.donation-btn.active {
+  background: #2e5f31;
+  color: white;
+}
+
+#customAmount {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Payment methods */
+.payment-methods {
+  margin: 20px 0;
+}
+
+.payment-methods label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.payment-methods input[type="text"] {
+  display: block;
+  width: 100%;
+  margin: 6px 0;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.hidden {
+  display: none;
+}
+
+.add-card, #verifyUPI, #confirmPayment {
+  background: #2e5f31;
+  color: white;
+  border: none;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.payment-info {
+  margin: 20px 0;
+  font-size: 14px;
+}
+
